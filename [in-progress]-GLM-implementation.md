@@ -22,7 +22,9 @@ This process aimed to determine the weight for the B matrix. Such as Y = XB +e. 
 Inputs : 
 * Hb data
 * Design matrix or a design_matrix_mat structure. 
+
 Output : 
+
 * B and the standard error e
 or a ChannelStats structure 
 
