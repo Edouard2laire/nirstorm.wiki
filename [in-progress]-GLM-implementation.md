@@ -36,6 +36,21 @@ This structure will hold information about the design matrix  such as :
 
 ## ChannelStats
 Similarly to Huppert's toolbox, ChannelStats holds subject and group level channel statistics info such as : 
-* 
-*
-*
+
+* description  - description of data (e.g. filename)
+* variables    - a table containing w/ source, detector, type, cond for each regression coefficient
+
+* beta         - regression coefficients
+* covb         - covariance of beta
+* dfe          - degrees of freedom
+
+* e            - standard error
+* cove         - covariance of the standard error 
+
+
+* demographics - Dictionary containing demographics info (e.g. demographics('age') returns 28)
+* conditions   - (dependent) list of stim conditions
+
+* tstat        - (dependent) t-stats of beta
+* p            - (dependent) p-values of beta
+* q            - (dependent) q-values of beta (false discovery rate)
