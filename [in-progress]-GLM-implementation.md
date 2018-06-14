@@ -4,6 +4,9 @@ This page is aimed to describe our specific implementation of the GLM in Brainst
 
 
 ## process_nst_compute_design_matrix
+
+![](http://i65.tinypic.com/qswor7.png)
+
 This process return the design matrix specification from the events, convolved with the canonical HRF.
 Inputs : 
 * Hb data
@@ -12,6 +15,9 @@ Inputs :
 
 Output : 
 * Design matrix
+
+
+
 
 ## process_nst_compute_ols
 This process aimed to determine the weight for the B matrix. Such as Y = XB +e. This process also return the error e that is made when using this model.
