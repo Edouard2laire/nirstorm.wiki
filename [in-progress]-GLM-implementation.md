@@ -41,7 +41,7 @@ This structure will hold information about the design matrix  such as :
 * X : the design matrix
 
 ## ChannelStats
-Similarly to Huppert's toolbox, ChannelStats holds subject and group level channel statistics info such as : 
+Similarly to Huppert's toolbox ( see [ChannelStats](https://bitbucket.org/huppertt/nirs-toolbox/src/default/%2Bnirs/%2Bcore/%40ChannelStats/ChannelStats.m) ), ChannelStats holds subject and group level channel statistics info such as : 
 
 * description  - description of data (e.g. filename)
 * variables    - a table containing w/ source, detector, type, cond for each regression coefficient
