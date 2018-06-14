@@ -25,9 +25,17 @@ Output :
 * Error : e 
 
 # Data Structure
-Our first process work by saving our data into datamat structure but for a better implementation we propose to implement new data structure in order to hold GLM parameters and data. 
+Our first process work by saving our data into matrixmat structure but for a better implementation we propose to implement new data structure in order to hold GLM parameters and data. having our own data structure will also let us define our own visualisation process ( eg visualisation of the design matrix, or the B parameters )  
 
+## design_matrix_mat : 
+This structure will hold information about the design matrix  such as : 
+* Regressors name 
+* Basis function 
+* Trend function 
+* X : the design matrix
 
-
-
-
+## ChannelStats
+Similarly to Huppert's toolbox, ChannelStats holds subject and group level channel statistics info such as : 
+* 
+*
+*
