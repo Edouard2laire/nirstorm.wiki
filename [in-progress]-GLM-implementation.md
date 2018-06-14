@@ -16,19 +16,15 @@ Inputs :
 Output : 
 * Design matrix
 
-
-
-
 ## process_nst_compute_ols
 This process aimed to determine the weight for the B matrix. Such as Y = XB +e. This process also return the error e that is made when using this model.
 
 Inputs : 
 * Hb data
-* Design matrix
-
+* Design matrix or a design_matrix_mat structure. 
 Output : 
-* B 
-* Error : e 
+* B and the standard error e
+or a ChannelStats structure 
 
 # Data Structure
 Our first process works by saving our data into a 'matrixmat' structure but for a better implementation we propose to implement new data structure in order to hold GLM parameters and data. having our own data structure will also let us define our own visualisation process ( eg visualisation of the design matrix, or the B parameters )  
