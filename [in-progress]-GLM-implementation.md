@@ -31,7 +31,7 @@ Output :
 * Error : e 
 
 # Data Structure
-Our first process work by saving our data into matrixmat structure but for a better implementation we propose to implement new data structure in order to hold GLM parameters and data. having our own data structure will also let us define our own visualisation process ( eg visualisation of the design matrix, or the B parameters )  
+Our first process works by saving our data into a 'matrixmat' structure but for a better implementation we propose to implement new data structure in order to hold GLM parameters and data. having our own data structure will also let us define our own visualisation process ( eg visualisation of the design matrix, or the B parameters )  
 
 ## design_matrix_mat : 
 This structure will hold information about the design matrix  such as : 
