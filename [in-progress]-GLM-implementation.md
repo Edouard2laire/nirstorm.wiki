@@ -16,7 +16,7 @@ Inputs :
 Output : 
 * Design matrix
 
-## process_nst_compute_ols
+## process_nst_compute_glm
 This process aimed to determine the weight for the B matrix. Such as Y = XB +e. This process also return the error e that is made when using this model.
 
 Inputs : 
