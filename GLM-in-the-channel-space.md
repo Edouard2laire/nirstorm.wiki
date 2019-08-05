@@ -37,7 +37,7 @@ The functional view of the protocol should consist of:
 * **GraspingRight** contains the raw data
 * **GraspingRight_Hb** contains the  contains pre-processed data:
   * Hb [Topo] contains the variations of concentration of oxy-hemoglobin (HbO), deoxy-hemoglobin (HbR) and total hemoglobin (HbT) from the measured light intensity time courses at different wavelengths.  The MBLL should be computed using the 5 first minutes of measurement as baseline windows.
-   * Hb [Topo] | band(0.01-0.15Hz) contains the filtered data use later as the input of the GLM when using a pre-coloring strategy. 
+   * Hb [Topo] | band(0.01-0.15Hz) contains the filtered data use later as the input of the GLM
    * AvgStd: GraspingRight (14) contains a windows-average of the data centered on each motor task [ see figure 3]
 
 ![Fig. 3 Visualization of the haemodynamic response](https://i.ibb.co/sgCsZRH/Nirs-response-visualisation.png)
@@ -47,7 +47,7 @@ The functional view of the protocol should consist of:
 
 ## First Level Analysis (subject level)
 
-The first level analysis relies on the so-called General Linear Model.  In a first time, we will explain the GLM using the pre-coloring method. The difference between pre-coloring and pre-whitening will be explained at the end of this tutorial.
+The first level analysis relies on the so-called General Linear Model.
 
 The statistical analysis is done in 3 steps : 
 * First, fitting the GLM model to the data using 'GLM - 1st level design and fit'
@@ -69,7 +69,11 @@ This process takes the following parameters
 * Optimization Method
     * 
 * Serial Correlation Pre-processing
-    * Method : Select the method to handle serial correlation in the noise. Pre-coloring will filter the data with the canonical HRF as define in NIRS-SPM. Pre-whitenning will fit a specific model to the noise and remove it. Pre-whitenning is more detailed at the end of this tutorial.
+    * Method : Select the method to handle serial correlation in the noise. Pre-coloring will filter the data with the canonical HRF as define in NIRS-SPM. The pre-whitening method implemented here will remove the noise auto-correlation by iteratively fit an AR(1) model to the noise.
+
+**Note :** There is two major differences in the data processing if you are using pre-whitening : 
+- You should resample the data to 5hz. This is needed because the pre-whitening process can be very long to run when the sampling rate is high. (approximately 30 minutes for one subject of this dataset after the resampling)
+- You should not use a low-pass filter as it will increase the auto-correlation of the noise. You can then replace the band-pass filter by a high-pass filter  with low cutoff frequency of 0.01Hz.
 
 * Design Matrix
    * Stimulation events : enter the name of the events used to compute the sign matrix. 
@@ -124,11 +128,7 @@ In order to compute the group level analysis, drag and drop tem into the process
 
 ## GLM Using pre-whitenning 
 
-The pre-whitening method implemented here will remove the noise auto-correlation by iteratively fit an AR(1) model to the noise.
 
-There is two major difference in the data processing when using pre-whitening : 
-- You should resample the data to 5hz. This is needed because the pre-whitening process can be very long to run when the sampling rate is high. (approximately 30 minutes for one subject of this dataset after the resampling)
-- You should not use a low-pass filter as it will increase the auto-correlation of the noise. You can then replace the band-pass filter by a high-pass filter  with low cutoff frequency of 0.01Hz.
 
 You can then use the 'GLM - 1st level design and fit' process with the following parameters : 
 
