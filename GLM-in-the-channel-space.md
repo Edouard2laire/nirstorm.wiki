@@ -13,7 +13,7 @@ Authors:
 * 12 right-handed subject 
 * 5 minutes of baseline followed by a block-design dominate hand grasping task.
 * Block design : 15 to 20 secs of rest followed by 15 secs of task. Repeated 15 times
-* 30 channels per wavelengths covering the visual area and the two motor cortex [ see figure 1]
+* 30 channels per wavelength covering the visual area and the two motor cortex [ see figure 1]
 * 2 wavelengths: 685nm and 830nm
 * Sampling rates : 12.5Hz 
 
