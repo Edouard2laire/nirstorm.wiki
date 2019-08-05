@@ -72,7 +72,19 @@ This process takes the following parameters
    * HRF model : select the model of the haemodynamic response that will be convoluted with your experimental design
    * Add constant regressor : if checked, a constant regressor will be added to the design matrix
 
-## Outputs : 
+#### Outputs : 
+
+The process will output a file called 'Hb [Topo] | band(0.01-0.15Hz) | GLM OLS_precoloring fitted model'. This file contains all the information about the model that have been fitted : - the B map, the design matrix, the covariance matrix, the residual mse, and the associate degree of freedom that will be used to perform the student-test. 
+
+You can display the B-map by double-clicking on the file. Each time point correspond to a specific regressor. You can also export this structure to Matlab to review the design matrix or the other parameters of the model.
+
+![*Fig. 5 GLM outputs*](https://i.ibb.co/CwRW95K/Bmap.png)
+
+*Fig. 5 Review of the fitted model*
+
+You can also ask the process to store the following additional information : 
+* Residual : contains the residual data that cannot be explained by the model (eg noise)
+* Fit : contains the signal explained by the model (X*B) 
 
 
 
