@@ -86,6 +86,32 @@ You can also ask the process to store the following additional information :
 * Residual : contains the residual data that cannot be explained by the model (eg noise)
 * Fit : contains the signal explained by the model (X*B) 
 
+### Compute contrast
+![](https://i.ibb.co/0pbbWrN/contrast.png)
+
+The goal of this process is to compute a contrast and its variance from a GLM result before computing the student test.
+Drag and drop "Hb [Topo] | band(0.01-0.15Hz) | GLM OLS_precoloring fitted model" into the process field and press "Run". In the process menu, select "NIRS-wip > GLM - 1st level design and fit.
+
+This process take the contrast vector as input. 
+You can either enter it as a SPM-like vector (eg '[ 1 -1]') or as a human-readable
+strings (eg '+ GraspingRight - Rest').
+
+This will output a file called 'GLM con  + GraspingRight  - Rest' that contains the contrast matrix (eg cB) and its associate covariance matrix.
+
+### Compute student test
+
+![](https://i.ibb.co/T2vc5pk/ttest.png)
+
+Drag and drop "GLM con  + GraspingRight  - Rest" into the process field and press "Run". In the process menu, select "NIRS-wip > GLM - contrast t-test.
+
+This will produce a file called 't-stat <> 0 : GLM con  + GraspingRight  - Rest'. To view the result, double click on this file. This will open a windows showing the t-value contains into the file, you can then right-click on this figure and chose 'View topography'.  You can then review the results for HbO or HbR by right-clicking on this new figure and selecting Montage > HbO > HbO or Montage > HbR > HbR as described in the next figure.
+
+![](https://i.ibb.co/Q8Y3ym2/GLM-view.png)
+
+You can also use brainstorm panel to chose the statistical threshold and the method for multiple comparison correction that you want to use as described in the next figure.
+![](https://i.ibb.co/GJvFKwV/GLM-panel.png) 
+
+
 
 
 
