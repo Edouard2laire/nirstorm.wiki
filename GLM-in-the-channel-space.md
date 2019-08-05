@@ -47,8 +47,12 @@ The functional view of the protocol should consist of:
 
 ## First Level Analysis (subject level)
 
-The first level analysis relies on the so-called General Linear Model.   
+The first level analysis relies on the so-called General Linear Model.  In a first time, we will explain the GLM using the pre-coloring methods. The difference between pre-coloring and pre-whitehning will be explained at the end of this tutorial.
 
+The statistical analysis is done in 3 steps : 
+* First, fitting the GLM model to the data using 'GLM - 1st level design and fit'
+* then, compute the contrast using 'GLM - 1st level contrast'
+* and finaly, compute the ttest using 'GLM - contrast t-test'
 
 ### Fitting the GLM model to the data 
 
@@ -90,7 +94,7 @@ You can also ask the process to store the following additional information :
 ![](https://i.ibb.co/0pbbWrN/contrast.png)
 
 The goal of this process is to compute a contrast and its variance from a GLM result before computing the student test.
-Drag and drop "Hb [Topo] | band(0.01-0.15Hz) | GLM OLS_precoloring fitted model" into the process field and press "Run". In the process menu, select "NIRS-wip > GLM - 1st level design and fit.
+Drag and drop "Hb [Topo] | band(0.01-0.15Hz) | GLM OLS_precoloring fitted model" into the process field and press "Run". In the process menu, select "NIRS-wip > GLM - 1st level contrast.
 
 This process take the contrast vector as input. 
 You can either enter it as a SPM-like vector (eg '[ 1 -1]') or as a human-readable
@@ -111,6 +115,10 @@ This will produce a file called 't-stat <> 0 : GLM con  + GraspingRight  - Rest'
 You can also use brainstorm panel to chose the statistical threshold and the method for multiple comparison correction that you want to use as described in the next figure.
 ![](https://i.ibb.co/GJvFKwV/GLM-panel.png) 
 
+## Second Level Analysis (group level)
+In order to process the group level analysis, you have to do the subject analyssi for each suject. You should end up with 11 files named "Hb [Topo] | band(0.01-0.15Hz) | GLM OLS_precoloring fitted model" (one file per subject)
+
+In order to compute the group level analysis, drag and drop tem into the process field and press "Run". In the process menu, select "NIRS-wip > GLM - MFX group t-test.
 
 
 
