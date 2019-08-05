@@ -47,12 +47,12 @@ The functional view of the protocol should consist of:
 
 ## First Level Analysis (subject level)
 
-The first level analysis relies on the so-called General Linear Model.  In a first time, we will explain the GLM using the pre-coloring methods. The difference between pre-coloring and pre-whitehning will be explained at the end of this tutorial.
+The first level analysis relies on the so-called General Linear Model.  In a first time, we will explain the GLM using the pre-coloring method. The difference between pre-coloring and pre-whitening will be explained at the end of this tutorial.
 
 The statistical analysis is done in 3 steps : 
 * First, fitting the GLM model to the data using 'GLM - 1st level design and fit'
 * then, compute the contrast using 'GLM - 1st level contrast'
-* and finaly, compute the ttest using 'GLM - contrast t-test'
+* and finally, compute the ttest using 'GLM - contrast t-test'
 
 ### Fitting the GLM model to the data 
 
@@ -122,7 +122,19 @@ In order to compute the group level analysis, drag and drop tem into the process
 
 **Note** : In this process, we assume that the montage is consistent across subject. (eg the montage is the same for each subject). This process will only keep the non-bad channel from all the subject. If you are using a different montage for each subject or have missing channels, we recommend you to project the concentration variation on the cortex before doing the GLM. For more information see [this tutorial](add)
 
+## GLM Using pre-whitenning 
 
-## To go further 
+The pre-whitening method implemented here will remove the noise auto-correlation by iteratively fit an AR(1) model to the noise.
+
+There is two major difference in the data processing when using pre-whitening : 
+- You should resample the data to 5hz. This is needed because the pre-whitening process can be very long to run when the sampling rate is high. (approximately 30 minutes for one subject of this dataset after the resampling)
+- You should not use a low-pass filter as it will increase the auto-correlation of the noise. You can then replace the band-pass filter by a high-pass filter  with low cutoff frequency of 0.01Hz.
+
+You can then use the 'GLM - 1st level design and fit' process with the following parameters : 
+
+
+
+The rest of the pipeline is then similar between pre-whitening and pre-coloring
+ 
 
  
