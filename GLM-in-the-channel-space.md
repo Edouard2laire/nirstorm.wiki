@@ -1,4 +1,9 @@
+* Warning : This tutorial describe a Work In Progress feature and might be subject of change. Please don't hesitate to give us feedback and questions by submitting new issues.
+
+
 This tutorial illustrates how to apply the General Linear Model in nirstorm to perform statistical analysis in the channel space. This tutorial will cover both individual analysis and group analysis
+
+
 
 Authors:
 * Edouard Delaire, PERFORM Centre and physics dpt., Concordia University, Montreal, Canada
@@ -17,5 +22,59 @@ Authors:
 *Fig. 1 Montage*
 
 
+## Data setup 
+* From the menu of the Brainstorm main panel:
+File > Load protocol > Load from zip file > Select the downloaded protocol file: protocol_nirs_glm_channel_space.zip
+
+## Pre-processed functional data
+
+Please refer to [this tutorial](http://neuroimage.usc.edu/brainstorm/Tutorials/NIRSFingerTapping) for details on how to perform pre-processings.
+
+The functional view of the protocol should consist of:
+
+![Fig. 2 Functional view of the protocol](https://i.ibb.co/PhwSzn5/protocol.png) 
+
+* **GraspingRight** contains the raw data
+* **GraspingRight_Hb** contains the  contains pre-processed data:
+  * Hb [Topo] contains the variations of concentration of oxy-hemoglobin (HbO), deoxy-hemoglobin (HbR) and total hemoglobin (HbT) from the measured light intensity time courses at different wavelengths.  The MBLL should be computed using the 5 first minutes of measurement as baseline windows.
+   * Hb [Topo] | band(0.01-0.15Hz) contains the filtered data use later as the input of the GLM when using a pre-coloring strategy. 
+   * AvgStd: GraspingRight (14) contains a windows-average of the data centered on each motor task [ see figure 3]
+
+![Fig. 3 Visualization of the haemodynamic response](https://i.ibb.co/sgCsZRH/Nirs-response-visualisation.png)
+
+*Fig. 3 Visualization of the haemodynamic response* 
+
+
+## First Level Analysis (subject level)
+
+The first level analysis relies on the so-called General Linear Model.   
+
+
+### Fitting the GLM model to the data 
+
+Drag and drop "Hb [Topo] | band(0.01-0.15Hz)" into the process field and press "Run". In the process menu, select "NIRS-wip > GLM - 1st level design and fit.
+
+![Fig. 4 GLM parameters](https://i.ibb.co/Vqd92Bt/pre-coloring-GLM-fit.png)
+
+*Fig. 4 GLM parameters*
+
+This process takes the following parameters 
+* Signal Information
+   * Applied High-pass filter : enter the value of the low-cutoff frequency used to remove low-frequency drift ( 0.01 here)  
+   * Ignore starting signal : enter the windows of time that you want to ignore from the beginning of the file. This can be useful if you want to ignore motion in the beginning of your recording or to separate the baseline from the actual task.
+* Optimization Method
+    * 
+* Serial Correlation Pre-processing
+    * Method : Select the method to handle serial correlation in the noise. Pre-coloring will filter the data with the canonical HRF as define in NIRS-SPM. Pre-whitenning will fit a specific model to the noise and remove it. Pre-whitenning is more detailed at the end of this tutorial.
+
+* Design Matrix
+   * Stimulation events : enter the name of the events used to compute the sign matrix. 
+   * HRF model : select the model of the haemodynamic response that will be convoluted with your experimental design
+   * Add constant regressor : if checked, a constant regressor will be added to the design matrix
+
+
+
+
+## To go further 
 
  
