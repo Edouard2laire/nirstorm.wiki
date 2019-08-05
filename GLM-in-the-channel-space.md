@@ -72,6 +72,8 @@ This process takes the following parameters
    * HRF model : select the model of the haemodynamic response that will be convoluted with your experimental design
    * Add constant regressor : if checked, a constant regressor will be added to the design matrix
 
+## Outputs : 
+
 
 
 
