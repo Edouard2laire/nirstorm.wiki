@@ -67,7 +67,7 @@ This process takes the following parameters
    * Applied High-pass filter : enter the value of the low-cutoff frequency used to remove low-frequency drift ( 0.01 here)  
    * Ignore starting signal : enter the windows of time that you want to ignore from the beginning of the file. This can be useful if you want to ignore motion in the beginning of your recording or to separate the baseline from the actual task.
 * Optimization Method
-    * 
+    * The GLM is solved using Ordinary Least Square equations. 
 * Serial Correlation Pre-processing
     * Method : Select the method to handle serial correlation in the noise. Pre-coloring will filter the data with the canonical HRF as define in NIRS-SPM. The pre-whitening method implemented here will remove the noise auto-correlation by iteratively fit an AR(1) model to the noise.
 
@@ -101,8 +101,7 @@ The goal of this process is to compute a contrast and its variance from a GLM re
 Drag and drop "Hb [Topo] | band(0.01-0.15Hz) | GLM OLS_precoloring fitted model" into the process field and press "Run". In the process menu, select "NIRS-wip > GLM - 1st level contrast.
 
 This process take the contrast vector as input. 
-You can either enter it as a SPM-like vector (eg '[ 1 -1]') or as a human-readable
-strings (eg '+ GraspingRight - Rest').
+You can either enter it as a SPM-like vector (eg '[ 1 -1]') or as a human-readable strings (eg '+ GraspingRight - Rest').
 
 This will output a file called 'GLM con  + GraspingRight  - Rest' that contains the contrast matrix (eg cB) and its associate covariance matrix.
 
@@ -126,15 +125,8 @@ In order to compute the group level analysis, drag and drop tem into the process
 
 **Note** : In this process, we assume that the montage is consistent across subject. (eg the montage is the same for each subject). This process will only keep the non-bad channel from all the subject. If you are using a different montage for each subject or have missing channels, we recommend you to project the concentration variation on the cortex before doing the GLM. For more information see [this tutorial](add)
 
-## GLM Using pre-whitenning 
+## Export data 
 
-
-
-You can then use the 'GLM - 1st level design and fit' process with the following parameters : 
-
-
-
-The rest of the pipeline is then similar between pre-whitening and pre-coloring
- 
+(* Todo *)
 
  
