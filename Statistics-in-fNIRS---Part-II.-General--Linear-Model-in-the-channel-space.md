@@ -1,13 +1,13 @@
 * Warning : This tutorial describe a Work In Progress feature and might be subject of change. Please don't hesitate to give us feedback and questions by submitting new issues.
 
 
-This tutorial illustrates how to apply the General Linear Model in nirstorm to perform statistical analysis in the channel space. This tutorial will cover both individual analysis and group analysis
-
-
+This tutorial use a grasping task to illustrate how to apply the General Linear Model in NIRSTORM to perform statistical analysis in the channel space. This tutorial will cover both individual analysis and group analysis
 
 Authors:
 * Edouard Delaire, PERFORM Centre and physics dpt., Concordia University, Montreal, Canada
+* Mélanie Pélégrini-Issac, Laboratoire d’Imagerie Biomédicale, Sorbonne Universités, Paris, France
 * Thomas Vincent, PERFORM Centre and physics dpt., Concordia University -- EPIC Center, Montreal Heart Institute, Montreal, Canada
+* Christophe Grova, PERFORM Centre and physics dpt., Concordia University, Montreal, Canada
 
 ## Presentation of the experiment
 * 12 right-handed subject 
