@@ -14,3 +14,16 @@ This tutorial illustrates how to perform GLM along the cortical surface: - estim
 ### Anatomy 
 
 ### Functionnal Data  
+
+## Analysis 
+
+### fNIRS pre-processing 
+
+### Source reconstruction 
+
+### GLM along the cortical surface 
+
+### Group analysis
+
+
+## Frequent questions
