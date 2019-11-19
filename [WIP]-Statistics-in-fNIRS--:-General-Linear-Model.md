@@ -20,7 +20,7 @@ In order to use General Linear Model two main steps are required : first, modeli
 
 
 The model used here is the standard model use to analyze functional MRI data and consists in finding the contribution of each regressor to the measured signal. To do so, in each channel we considered the following multiple linear regression equation:  Y = Xβ + E, 
-where Y is a vector (t × 1) that contains the haemodynamics data for a specific channel for t times, X is a matrix (t × ncond) called the design matrix where each column corre- sponds to a specific regressor, β is a vector (ncond × 1) that contains the weight associated to each regressor and E is an additive noise.
+where Y is a vector (t × 1) that contains the haemodynamics data for a specific channel for t times, X is a matrix (t × ncond) called the design matrix where each column corresponds to a specific regressor, β is a vector (ncond × 1) that contains the weight associated to each regressor and E is an additive noise.
 
 The design matrix X is obtained using the standard hemodynamic response as detailed by Scholkmann et al. (2014). This typical hemodynamic response is then convolve with the experimental design. 
 
