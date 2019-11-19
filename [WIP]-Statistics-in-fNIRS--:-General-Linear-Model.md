@@ -1,6 +1,7 @@
 #  Statistics in fNIRS - General Linear Model
 
-Authors: Edouard Delaire, Zhengchen Cai, Tomas Vincent, Christophe Grova (* TODO*) 
+Contributors : 
+Edouard Delaire, Zhengchen Cai, Tomas Vincent, Christophe Grova (* TODO*) 
 
 ## Introduction 
 
@@ -23,6 +24,9 @@ where Y is a vector (t × 1) that contains the haemodynamics data for a specific
 The design matrix X is obtained using the standard hemodynamic response as detailed by Scholkmann et al. (2014). This typical hemodynamic response is then convolve with the experimental design. 
 
 ![Design matrix X](https://i.imgur.com/QMc1XBL.png)
+
+Here we 
+
 
 
 
