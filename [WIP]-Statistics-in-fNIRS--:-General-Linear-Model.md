@@ -29,9 +29,11 @@ The design matrix X is obtained using the standard hemodynamic response as detai
 In order to deal with the serial correlation of the residual, two options are implemented here : pre-whitening that use an AR(1) model to model the residuals, and pre-coloring that apply a filter to the data with a well-known auto-correlation structure to overwrite the unknown correlation of the noise. 
 
 We then detect the significant activation by doing the two following hypotheses : 
+
 ![hypothesis](https://i.ibb.co/d4xdTk2/Capture-d-cran-2019-11-19-15-03-37.png) 
 
 which lead to the following student t-test : 
+
 ![student t-test](https://i.ibb.co/KKx32Hs/Capture-d-cran-2019-11-19-15-04-06.png)
 with sigma the corresponding variance. 
 
