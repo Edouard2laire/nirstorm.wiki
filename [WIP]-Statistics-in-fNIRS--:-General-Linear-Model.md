@@ -15,7 +15,17 @@ This tutorial illustrates how to determine what region is activated when a subje
 
 ## Theory : Description of the General Linear Model 
 
-https://github.com/Edouard2laire/nirstorm/wiki/Statistics-in-fNIRS--:-Part-I.-Description-of-the-General-Linear-Model
+The main objectives of the GLM is to model our signal which are the HbO and HbR variation obtained from the MBLL by a series of function called regressor that modeled our conditions such as task or rest and regressors that model nuisance components (for example related to heart beat or respiration).
+This model is the standard model use to analyze functional MRI data[11] and consists in finding the contribution of each regressor to the measured signal. To do so, in each channel we considered the following multiple linear regression equation:
+Y = Xβ + E, 
+where Y is a vector (t × 1) that contains the haemodynamics data for a specific channel for t times, X is a matrix (t × ncond) called the design matrix where each column corre- sponds to a specific regressor, β is a vector (ncond × 1) that contains the weight associated to each regressor and E is an additive noise.
+
+The design matrix X is obtained using the standard hemodynamic response as detailed by Scholkmann et al. (2014). This typical hemodynamic response is then convolve with the experimental design. 
+
+![Design matrix X](https://i.imgur.com/QMc1XBL.png)
+
+
+
 
 ## Utilization of the General Linear Model in the channel space
 
