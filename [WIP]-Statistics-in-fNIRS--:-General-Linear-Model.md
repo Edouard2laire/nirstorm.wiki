@@ -16,19 +16,24 @@ This tutorial illustrates how to determine what region is activated when a subje
 
 ## Theory : Description of the General Linear Model 
 
-The main objectives of the GLM is to model our signal which are the HbO and HbR variation obtained from the MBLL by a series of function called regressor that modeled our conditions such as task or rest and regressors that model nuisance components (for example related to heart beat or respiration).
-This model is the standard model use to analyze functional MRI data[11] and consists in finding the contribution of each regressor to the measured signal. To do so, in each channel we considered the following multiple linear regression equation:
-Y = Xβ + E, 
+In order to use General Linear Model two main steps are required : first, modeling the expected response and using a multiple linear regression to detect the importance of each expected response in the acquired signal, then using student t-test to detect significant responses. 
+
+
+The model used here is the standard model use to analyze functional MRI data and consists in finding the contribution of each regressor to the measured signal. To do so, in each channel we considered the following multiple linear regression equation:  Y = Xβ + E, 
 where Y is a vector (t × 1) that contains the haemodynamics data for a specific channel for t times, X is a matrix (t × ncond) called the design matrix where each column corre- sponds to a specific regressor, β is a vector (ncond × 1) that contains the weight associated to each regressor and E is an additive noise.
 
 The design matrix X is obtained using the standard hemodynamic response as detailed by Scholkmann et al. (2014). This typical hemodynamic response is then convolve with the experimental design. 
 
 ![Design matrix X](https://i.imgur.com/QMc1XBL.png)
 
-Here we 
+In order to deal with the serial correlation of the residual, two options are implemented here : pre-whitening that use an AR(1) model to model the residuals, and pre-coloring that apply a filter to the data with a well-known auto-correlation structure to overwrite the unknown correlation of the noise. 
 
+We then detect the significant activation by doing the two following hypotheses : 
+![hypothesis](https://i.ibb.co/d4xdTk2/Capture-d-cran-2019-11-19-15-03-37.png) 
 
-
+which lead to the following student t-test : 
+![student t-test](https://i.ibb.co/KKx32Hs/Capture-d-cran-2019-11-19-15-04-06.png)
+with sigma the corresponding variance. 
 
 
 ## Utilization of the General Linear Model in the channel space
