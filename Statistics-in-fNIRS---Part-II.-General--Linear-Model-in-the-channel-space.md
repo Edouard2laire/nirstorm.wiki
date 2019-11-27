@@ -16,6 +16,7 @@ This tutorial use a grasping task to illustrate how to apply the General Linear 
 
 
 ## Data setup 
+* Download the brainstorm protocol here : (* todo : add link *)
 * From the menu of the Brainstorm main panel:
 File > Load protocol > Load from zip file > Select the downloaded protocol file: protocol_nirs_glm_channel_space.zip
 
