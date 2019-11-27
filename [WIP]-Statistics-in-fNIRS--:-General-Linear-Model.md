@@ -3,10 +3,11 @@
 Contributors : 
 * Edouard Delaire, PERFORM Centre and physics dpt., Concordia University, Montreal, Canada
 * Mélanie Pélégrini-Issac, Laboratoire d’Imagerie Biomédicale, Sorbonne Universités, Paris, France
+* Laurent Hugueville, Laboratoire d’Imagerie Biomédicale, Sorbonne Universités, Paris, France
+* Denis Schwartz, Laboratoire d’Imagerie Biomédicale, Sorbonne Universités, Paris, France
 * Thomas Vincent, PERFORM Centre and physics dpt., Concordia University -- EPIC Center, Montreal Heart Institute, Montreal, Canada
 * Christophe Grova, PERFORM Centre and physics dpt., Concordia University, Montreal, Canada
 
-(*to do*)
 
 ## Introduction 
 
