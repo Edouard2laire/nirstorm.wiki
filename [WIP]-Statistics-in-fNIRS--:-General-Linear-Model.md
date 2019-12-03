@@ -2,9 +2,10 @@
 
 Contributors : 
 * Edouard Delaire, PERFORM Centre and physics dpt., Concordia University, Montreal, Canada
-* Mélanie Pélégrini-Issac, Laboratoire d’Imagerie Biomédicale, Sorbonne Universités, Paris, France
-* Laurent Hugueville, Laboratoire d’Imagerie Biomédicale, Sorbonne Universités, Paris, France
-* Denis Schwartz, Laboratoire d’Imagerie Biomédicale, Sorbonne Universités, Paris, France
+* Mélanie Pélégrini-Issac, Sorbonne Université, CNRS, INSERM, Laboratoire d’Imagerie Biomédicale, LIB, F-75006, Paris, France 
+* Fida Najjar, Sorbonne Université, CNRS, INSERM, Laboratoire d’Imagerie Biomédicale, LIB, F-75006, Paris, France
+* Laurent Hugueville, Institut du Cerveau et de la Moelle épinière – ICM, Sorbonne Universités, UPMC Univ Paris 06, Inserm U1127, CNRS UMR 7225, Paris, France
+* Denis Schwartz, Institut du Cerveau et de la Moelle épinière – ICM, Sorbonne Universités, UPMC Univ Paris 06, Inserm U1127, CNRS UMR 7225, Paris, France
 * Thomas Vincent, PERFORM Centre and physics dpt., Concordia University -- EPIC Center, Montreal Heart Institute, Montreal, Canada
 * Christophe Grova, PERFORM Centre and physics dpt., Concordia University, Montreal, Canada
 
