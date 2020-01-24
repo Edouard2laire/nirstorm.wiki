@@ -1,5 +1,14 @@
 This module uses a grasping task to illustrate how to apply the General Linear Model in NIRSTORM to perform statistical analysis in the channel space. This module will cover both individual analysis and group analysis
 
+## Presentation of the experiment
+* (*todo*) right-handed subject 
+* 5 minutes of baseline followed by a block-design dominate hand grasping task.
+* Block design : 15 to 20 secs of rest followed by 15 secs of task. Repeated 15 times
+* 30 channels per wavelength covering the visual area and the two motor cortex [ see figure 1]
+* 2 wavelengths: 685nm and 830nm
+* Sampling rates : 12.5Hz 
+
+![Fig. 1 Montage](https://i.ibb.co/n064dgm/montage.png )
 
 ##  Disclamer :  
 This tutorial dataset remains a property of the Spine and Brain Institute (ICM), Paris. Its use and transfer outside the Brainstorm tutorial, e.g. for research purposes, is prohibited without written consent from the ICM Laboratory.
@@ -11,18 +20,9 @@ This experiment was conducted in 2017 at ICM by :
 * Laurent Hugueville, Institut du Cerveau et de la Moelle épinière – ICM, Sorbonne Universités, UPMC Univ Paris 06, Inserm U1127, CNRS UMR 7225, Paris, France
 * Denis Schwartz, Institut du Cerveau et de la Moelle épinière – ICM, Sorbonne Universités, UPMC Univ Paris 06, Inserm U1127, CNRS UMR 7225, Paris, France
 
- 
-## Presentation of the experiment
-* (*todo*) right-handed subject 
-* 5 minutes of baseline followed by a block-design dominate hand grasping task.
-* Block design : 15 to 20 secs of rest followed by 15 secs of task. Repeated 15 times
-* 30 channels per wavelength covering the visual area and the two motor cortex [ see figure 1]
-* 2 wavelengths: 685nm and 830nm
-* Sampling rates : 12.5Hz 
+ All the participant signed a written consent form and ethic was approved by ethic committee of Île-de-France 6 ( CCP number : ) 
 
-![Fig. 1 Montage](https://i.ibb.co/n064dgm/montage.png )
 
-*Fig. 1 Montage*
 
 ## individual analysis
 ### Data setup 
