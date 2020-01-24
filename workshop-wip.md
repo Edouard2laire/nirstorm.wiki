@@ -1,7 +1,10 @@
 This module uses a grasping task to illustrate how to apply the General Linear Model in NIRSTORM to perform statistical analysis in the channel space. This module will cover both individual analysis and group analysis
 
-## Authors :  
-This experiment was conducted at ICM in Paris in 2017. 
+
+##  Disclamer :  
+This tutorial dataset remains a property of the Spine and Brain Institute (ICM), Paris. Its use and transfer outside the Brainstorm tutorial, e.g. for research purposes, is prohibited without written consent from the ICM Laboratory.
+
+This experiment was conducted in 2017 at ICM by :  
 
 * Mélanie Pélégrini-Issac, Sorbonne Université, CNRS, INSERM, Laboratoire d’Imagerie Biomédicale, LIB, F-75006, Paris, France 
 * Fida Najjar, Sorbonne Université, CNRS, INSERM, Laboratoire d’Imagerie Biomédicale, LIB, F-75006, Paris, France
@@ -9,7 +12,6 @@ This experiment was conducted at ICM in Paris in 2017.
 * Denis Schwartz, Institut du Cerveau et de la Moelle épinière – ICM, Sorbonne Universités, UPMC Univ Paris 06, Inserm U1127, CNRS UMR 7225, Paris, France
 
  
-
 ## Presentation of the experiment
 * (*todo*) right-handed subject 
 * 5 minutes of baseline followed by a block-design dominate hand grasping task.
