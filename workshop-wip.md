@@ -37,13 +37,12 @@ After loading the protocol, your brainstorm database should contains the followi
 
 * **GraspingRight** contains the raw data
 * **GraspingRight_Hb** contains the  contains pre-processed data:
-  * Hb [Topo] contains the variations of concentration of oxy-hemoglobin (HbO), deoxy-hemoglobin (HbR) and total hemoglobin (HbT) from the measured light intensity time courses at different wavelengths.  The MBLL should be computed using the 5 first minutes of measurement as baseline windows.
-   * Hb [Topo] | band(0.01-0.15Hz) contains the filtered data use later as the input of the GLM
+  * Hb [Topo] contains the variations of concentration of oxy-hemoglobin (HbO), deoxy-hemoglobin (HbR) and total hemoglobin (HbT) from the measured light intensity time courses at different wavelengths.  The MBLL is computed using the 5 first minutes of measurement as baseline windows.
+   * Hb [Topo] | band(0.01-0.1Hz) contains the filtered data filtered between 0.01Hz and 0.15Hz
    * AvgStd: GraspingRight (14) contains a windows-average of the data centered on each motor task [ see figure 3]
+   * Hb [Topo] | high(0.01Hz) contains the filtered data filtered with a highpass filter having a cuttoff frequency of  0.01Hz. This signal have then been resample to 5 Hz (Hb [Topo] | high(0.01Hz) | resample(5Hz))
 
 ![Fig. 3 Visualization of the haemodynamic response](https://i.ibb.co/sgCsZRH/Nirs-response-visualisation.png)
-
-*Fig. 3 Visualization of the haemodynamic response* 
 
 
 ### GLM analysis using pre-coloring
