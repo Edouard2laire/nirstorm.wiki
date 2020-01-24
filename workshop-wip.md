@@ -19,11 +19,9 @@ File > Load protocol > Load from zip file > Select the downloaded protocol file:
 
 ## Pre-processed functional data
 
-Please refer to [this tutorial](http://neuroimage.usc.edu/brainstorm/Tutorials/NIRSFingerTapping) for details on how to perform pre-processings.
+After loading the protocol, your brainstorm database should contains the following files : 
 
-The functional view of the protocol should consist of:
-
-![Fig. 2 Functional view of the protocol](https://i.ibb.co/PhwSzn5/protocol.png) 
+![Fig. 2 Functional view of the protocol](https://i.ibb.co/X2Cv3pj/BRAINSTORM-PROTOCOL-SUBJECT.png) 
 
 * **GraspingRight** contains the raw data
 * **GraspingRight_Hb** contains the  contains pre-processed data:
