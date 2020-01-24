@@ -116,7 +116,16 @@ You can also use brainstorm panel to chose the statistical threshold and the met
 - You should resample the data to 5hz. This is needed because the pre-whitening process can be very long to run when the sampling rate is high. (approximately 30 minutes for one subject of this dataset after the resampling)
 - You should not use a low-pass filter as it will increase the auto-correlation of the noise. You can then replace the band-pass filter by a high-pass filter  with low cutoff frequency of 0.01Hz.
 
+* Drag and drop "Hb [Topo] | high(0.01Hz) | resample(5Hz)" into the process field and press "Run". In the process menu, select "NIRS-wip > GLM - 1st level design and fit. and repeat the same process as above but select pre-whitening instead of pre-coloring.
+
+
+
 ## Second Level Analysis (group level)
+
+### Data setup 
+* From the menu of the Brainstorm main panel:
+File > Load protocol > Load from zip file > Select the downloaded protocol file: 'Nirstorm_workshop_PERFORM_2020/GLM_analysis/protocol_nirs_glm_group.zip'
+
 In order to process the group level analysis, you have to do the subject analyssi for each suject. You should end up with 11 files named "Hb [Topo] | band(0.01-0.15Hz) | GLM OLS_precoloring fitted model" (one file per subject)
 
 In order to compute the group level analysis, drag and drop tem into the process field and press "Run". In the process menu, select "NIRS-wip > GLM - MFX group t-test.
