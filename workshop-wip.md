@@ -39,8 +39,10 @@ After loading the protocol, your brainstorm database should contains the followi
 * **GraspingRight_Hb** contains the  contains pre-processed data:
   * Hb [Topo] contains the variations of concentration of oxy-hemoglobin (HbO), deoxy-hemoglobin (HbR) and total hemoglobin (HbT) from the measured light intensity time courses at different wavelengths.  The MBLL is computed using the 5 first minutes of measurement as baseline windows.
    * Hb [Topo] | band(0.01-0.1Hz) contains the filtered data filtered between 0.01Hz and 0.15Hz
-   * AvgStd: GraspingRight (14) contains a windows-average of the data centered on each motor task [ see figure 3]
+   * AvgStd: GraspingRight (14) contains a windows-average of the data centered on each motor task [ see bellow]
    * Hb [Topo] | high(0.01Hz) contains the filtered data filtered with a highpass filter having a cuttoff frequency of  0.01Hz. This signal have then been resample to 5 Hz (Hb [Topo] | high(0.01Hz) | resample(5Hz))
+
+To visualize the haemodynamic response response, double click on Hb [Topo] | band(0.01-0.1Hz). You can then change the montage selection by right clicking on the figure and then selecting Montage > Motor right, Motor Left, Visual overlay to only see channels corresponding to that area. Select NIRS overlay to see all the channels. 
 
 ![Fig. 3 Visualization of the haemodynamic response](https://i.ibb.co/2NNXDpF/averageb.png)
 
