@@ -126,7 +126,17 @@ You can also use brainstorm panel to chose the statistical threshold and the met
 * From the menu of the Brainstorm main panel:
 File > Load protocol > Load from zip file > Select the downloaded protocol file: 'Nirstorm_workshop_PERFORM_2020/GLM_analysis/protocol_nirs_glm_group.zip'
 
-In order to process the group level analysis, you have to do the subject analyssi for each suject. You should end up with 11 files named "Hb [Topo] | band(0.01-0.15Hz) | GLM OLS_precoloring fitted model" (one file per subject)
+
+### Group analysis
+
+To proceed to the group analysis, we will first do a group average by averaging each of the subject average. To do so, put every subject into the process field, and select the average file using the search option : 
+![]((https://user-images.githubusercontent.com/24530402/73059916-c4586300-3e64-11ea-8857-469debdd69f2.png)
+
+you should end up with 6 files to average : 
+
+![](https://user-images.githubusercontent.com/24530402/73060023-f669c500-3e64-11ea-83f8-e12f0704e2b0.png)
+ 
+In order to process the group level analysis, you have to do the subject analysis for each subject. You should end up with 11 files named "Hb [Topo] | band(0.01-0.15Hz) | GLM OLS_precoloring fitted model" (one file per subject)
 
 In order to compute the group level analysis, drag and drop tem into the process field and press "Run". In the process menu, select "NIRS-wip > GLM - MFX group t-test.
 
