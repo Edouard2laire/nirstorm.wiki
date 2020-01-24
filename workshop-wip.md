@@ -14,9 +14,8 @@ This module uses a grasping task to illustrate how to apply the General Linear M
 
 
 ## Data setup 
-* Download the brainstorm protocol here : (* todo : add link *)
 * From the menu of the Brainstorm main panel:
-File > Load protocol > Load from zip file > Select the downloaded protocol file: protocol_nirs_glm_channel_space.zip
+File > Load protocol > Load from zip file > Select the downloaded protocol file: 'Nirstorm_workshop_PERFORM_2020/GLM_analysis/protocol_nirs_glm_subject.zip'
 
 ## Pre-processed functional data
 
