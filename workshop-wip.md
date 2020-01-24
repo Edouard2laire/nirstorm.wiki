@@ -67,20 +67,16 @@ Drag and drop "Hb [Topo] | band(0.01-0.15Hz)" into the process field and press "
 This process takes the following parameters 
 * Signal Information
    * Applied High-pass filter : enter the value of the low-cutoff frequency used to remove low-frequency drift ( 0.01 here)  
-   * Ignore starting signal : enter the windows of time that you want to ignore from the beginning of the file. This can be useful if you want to ignore motion in the beginning of your recording or to separate the baseline from the actual task.
+   * Ignore starting signal : enter the windows of time that you want to ignore from the beginning of the file. This can be useful if you want to ignore motion in the beginning of your recording or to separate the baseline from the actual task. Here, enter 290s to remove the baseline. 
 * Optimization Method
     * The GLM is solved using Ordinary Least Square equations. 
 * Serial Correlation Pre-processing
-    * Method : Select the method to handle serial correlation in the noise. Pre-coloring will filter the data with the canonical HRF as define in NIRS-SPM. The pre-whitening method implemented here will remove the noise auto-correlation by iteratively fit an AR(1) model to the noise.
-
-**Note :** There is two major differences in the data processing if you are using pre-whitening : 
-- You should resample the data to 5hz. This is needed because the pre-whitening process can be very long to run when the sampling rate is high. (approximately 30 minutes for one subject of this dataset after the resampling)
-- You should not use a low-pass filter as it will increase the auto-correlation of the noise. You can then replace the band-pass filter by a high-pass filter  with low cutoff frequency of 0.01Hz.
+    * Method : Select the method to handle serial correlation in the noise. Pre-coloring will filter the data with the canonical HRF as define in NIRS-SPM. The pre-whitening method implemented here will remove the noise auto-correlation by iteratively fit an AR(1) model to the noise. Here chose pre-coloring
 
 * Design Matrix
-   * Stimulation events : enter the name of the events used to compute the sign matrix. 
-   * HRF model : select the model of the haemodynamic response that will be convoluted with your experimental design
-   * Add constant regressor : if checked, a constant regressor will be added to the design matrix
+   * Stimulation events : enter the name of the events used to compute the sign matrix.  Here enter 'GraspingRight,Rest'
+   * HRF model : select the model of the haemodynamic response that will be convoluted with your experimental design : Here select canonical
+   * Add constant regressor : if checked, a constant regressor will be added to the design matrix. 
 
 #### Outputs : 
 
@@ -116,7 +112,9 @@ You can also use brainstorm panel to chose the statistical threshold and the met
 ![](https://i.ibb.co/GJvFKwV/GLM-panel.png) 
 
 ### GLM analysis using pre-whitening
-
+**Note :** There is two major differences in the data processing if you are using pre-whitening : 
+- You should resample the data to 5hz. This is needed because the pre-whitening process can be very long to run when the sampling rate is high. (approximately 30 minutes for one subject of this dataset after the resampling)
+- You should not use a low-pass filter as it will increase the auto-correlation of the noise. You can then replace the band-pass filter by a high-pass filter  with low cutoff frequency of 0.01Hz.
 
 ## Second Level Analysis (group level)
 In order to process the group level analysis, you have to do the subject analyssi for each suject. You should end up with 11 files named "Hb [Topo] | band(0.01-0.15Hz) | GLM OLS_precoloring fitted model" (one file per subject)
