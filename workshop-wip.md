@@ -42,7 +42,7 @@ After loading the protocol, your brainstorm database should contains the followi
    * AvgStd: GraspingRight (14) contains a windows-average of the data centered on each motor task [ see figure 3]
    * Hb [Topo] | high(0.01Hz) contains the filtered data filtered with a highpass filter having a cuttoff frequency of  0.01Hz. This signal have then been resample to 5 Hz (Hb [Topo] | high(0.01Hz) | resample(5Hz))
 
-![Fig. 3 Visualization of the haemodynamic response](https://i.ibb.co/sgCsZRH/Nirs-response-visualisation.png)
+![Fig. 3 Visualization of the haemodynamic response](https://i.ibb.co/2NNXDpF/averageb.png)
 
 
 ### GLM analysis using pre-coloring
