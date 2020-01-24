@@ -12,12 +12,12 @@ This module uses a grasping task to illustrate how to apply the General Linear M
 
 *Fig. 1 Montage*
 
-
-## Data setup 
+## individual analysis
+### Data setup 
 * From the menu of the Brainstorm main panel:
 File > Load protocol > Load from zip file > Select the downloaded protocol file: 'Nirstorm_workshop_PERFORM_2020/GLM_analysis/protocol_nirs_glm_subject.zip'
 
-## Pre-processed functional data
+### Presentation of the data
 
 After loading the protocol, your brainstorm database should contains the following files : 
 
@@ -34,8 +34,8 @@ After loading the protocol, your brainstorm database should contains the followi
 *Fig. 3 Visualization of the haemodynamic response* 
 
 
-## First Level Analysis (subject level)
-
+### GLM analysis using pre-coloring
+ 
 The first level analysis relies on the so-called General Linear Model.
 
 The statistical analysis is done in 3 steps : 
@@ -101,6 +101,9 @@ This will produce a file called 't-stat <> 0 : GLM con  + GraspingRight  - Rest'
 
 You can also use brainstorm panel to chose the statistical threshold and the method for multiple comparison correction that you want to use as described in the next figure.
 ![](https://i.ibb.co/GJvFKwV/GLM-panel.png) 
+
+### GLM analysis using pre-whitening
+
 
 ## Second Level Analysis (group level)
 In order to process the group level analysis, you have to do the subject analyssi for each suject. You should end up with 11 files named "Hb [Topo] | band(0.01-0.15Hz) | GLM OLS_precoloring fitted model" (one file per subject)
