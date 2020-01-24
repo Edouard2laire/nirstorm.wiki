@@ -139,7 +139,7 @@ The result is in the group analysis folder and can be analyzed as previously :
 ![grp_average](https://user-images.githubusercontent.com/24530402/73060562-19e13f80-3e66-11ea-9298-6e9e3a93ecf2.png)
 
 
-To perform group analysis using GLM, select all subject in the process field, and select 'GLM OLS_precoloring fitted model' or 'GLM AR1_OLS fitted model' (if you want to use pre-coloring or pre-whitening) and compute GLN - MFX group ttest. 
+To perform group analysis using GLM, select all subject in the process field, and select 'GLM_OLS con  + GraspingRight  - Rest' or 'GLM_white con  + GraspingRight  - Rest' (if you want to use pre-coloring or pre-whitening) and compute GLN - MFX group ttest. 
 
 ![mfx](https://user-images.githubusercontent.com/24530402/73060787-a0961c80-3e66-11ea-88a9-6f7387784853.png)
 
