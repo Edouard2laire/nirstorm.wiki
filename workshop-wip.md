@@ -143,7 +143,11 @@ To perform group analysis using GLM, select all subject in the process field, an
 
 ![mfx](https://user-images.githubusercontent.com/24530402/73060787-a0961c80-3e66-11ea-88a9-6f7387784853.png)
 
+We finaly end up with this result at the group level using GLM and pre-coloring : 
 
+![result_grp](https://user-images.githubusercontent.com/24530402/73062195-cf61c200-3e69-11ea-97be-11a3c96cae03.png) 
+
+The result is not significant when correcting for multiple comparison because of the group size of only 5 subject. 
 
 
 In order to compute the group level analysis, drag and drop tem into the process field and press "Run". In the process menu, select "NIRS-wip > GLM - MFX group t-test.
